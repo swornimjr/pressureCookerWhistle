@@ -1,0 +1,17 @@
+{
+  "name": "Cooker Whistle Counter",
+  "short_name": "Whistle",
+  "description": "Count pressure cooker whistles for your daal and meat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
